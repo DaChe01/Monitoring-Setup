@@ -1,0 +1,29 @@
+# Ignore Python cache files (in case you use any Python scripts)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Ansible generated files
+*.retry
+
+# Ignore Docker volumes and containers (if accidentally added)
+*.log
+*.pid
+
+# Ignore local secrets / credentials
+*.env
+secret.yml
+
+# Ignore node modules (if any frontend code added later)
+node_modules/
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
